@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Notion__notion-fetch",
+      "Bash(pip install:*)",
+      "Bash(python sop_creator.py)"
+    ]
+  }
+}
